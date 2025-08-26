@@ -1,0 +1,102 @@
+body{
+    height: 100vh;
+}
+
+
+.main_title{
+    text-align: center;
+    font-family: Mulish;
+font-weight: 700;
+font-style: Bold;
+font-size: 48px;
+margin-top: 76px;
+}
+
+
+.main_img{
+    margin-top: 75px;
+    margin-left: 130px;
+}
+
+
+div >p{
+    font-family: Mulish;
+font-weight: 300;
+font-size: 18px;
+
+
+}
+
+.main_container{
+    display: flex;
+}
+
+
+.main_box{
+    display: flex;
+    flex-wrap: wrap;
+}
+
+
+.main_title2{
+    font-family: Mulish;
+font-weight: 700;
+font-size: 36px;
+margin-left: 117px;
+width: 434px;
+}
+
+
+.main_title3{
+    font-family: Mulish;
+font-weight: 300;
+font-size: 18px;
+width: 434px;
+height: 121.59px;
+}
+
+
+.main_more{
+   font-family: Mulish;
+font-weight: 700;
+font-size: 17px;
+text-decoration: none;
+list-style: none;
+border: 4px solid blue;
+width: 201px;
+height: 56.74px;
+border-radius: 55px;
+display: flex;
+justify-content: center;
+align-items: center;
+color: blue;
+}
+
+
+ul >li >a{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    list-style: none;
+    text-decoration: none;
+    color: blue;
+}
+
+
+ul >li{
+   display: flex;
+    justify-content: center;
+    align-items: center;
+    list-style: none;
+    text-decoration: none;
+    color: blue;  
+}
+
+
+.main_title4{
+    text-align: center;
+    margin-top: 152px;
+    font-family: Mulish;
+    font-weight: 700;
+    font-size: 36px;
+}
